@@ -1,0 +1,1 @@
+{"name":"sonaria-disonancia","version":"1.0.0-beta.1","private":true,"engines":{"node":">=20"},"scripts":{"start":"node server.cjs","test":"node test.cjs && node test011.cjs && node test012.cjs && node test_beta.cjs"}}
